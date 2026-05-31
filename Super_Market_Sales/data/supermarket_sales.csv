@@ -1,0 +1,201 @@
+Invoice ID	Branch	City	Customer type	Gender	Product line	Unit price	Quantity	Tax 5%	Total	Date	Payment	Rating
+382208d2-3	B	Naypyitaw	Member	Male	Electronic accessories	20.57	3	3.09	64.8	27-10-2025	Ewallet	9
+69de5faf-1	A	Mandalay	Member	Female	Sports and travel	42.3	8	16.92	355.32	25-05-2025	Credit card	6.1
+0492bcf2-5	C	Naypyitaw	Member	Female	Health and beauty	53.24	6	15.97	335.41	03-04-2026	Credit card	4.4
+df31038d-4	A	Naypyitaw	Normal	Male	Fashion accessories	50.35	3	7.55	158.6	04-10-2025	Ewallet	4.6
+7ddbd469-f	C	Naypyitaw	Member	Female	Fashion accessories	43.1	2	4.31	90.51	28-04-2026	Cash	7.6
+c7158383-f	B	Yangon	Normal	Male	Electronic accessories	77.98	4	15.6	327.52	25-07-2025	Credit card	4.3
+aba7161c-8	B	Naypyitaw	Normal	Male	Fashion accessories	68.59	2	6.86	144.04	29-08-2025	Credit card	5.4
+2d26086b-1	B	Mandalay	Member	Male	Sports and travel	44.93	6	13.48	283.06	27-07-2025	Ewallet	4.2
+4bb8a01f-6	C	Yangon	Member	Female	Electronic accessories	67.94	2	6.79	142.67	05-07-2025	Credit card	7.1
+278e27f0-c	B	Naypyitaw	Member	Male	Electronic accessories	86.01	6	25.8	541.86	25-11-2025	Cash	4.2
+092aa447-1	A	Naypyitaw	Member	Female	Home and lifestyle	57.12	3	8.57	179.93	17-09-2025	Credit card	9.9
+cc1f759f-6	A	Mandalay	Normal	Male	Sports and travel	64.04	8	25.62	537.94	14-05-2026	Cash	8.1
+1a7865b3-b	B	Mandalay	Member	Female	Electronic accessories	46.09	3	6.91	145.18	27-12-2025	Credit card	5.6
+1f6139f5-8	B	Mandalay	Normal	Female	Health and beauty	27.46	2	2.75	57.67	13-10-2025	Cash	9.8
+863cc9b1-6	A	Naypyitaw	Normal	Female	Electronic accessories	47.4	7	16.59	348.39	19-02-2026	Credit card	4.8
+f6a870fe-d	A	Mandalay	Normal	Male	Electronic accessories	42.67	7	14.93	313.62	15-07-2025	Ewallet	4.9
+6959bdb6-4	A	Mandalay	Normal	Female	Sports and travel	94.02	10	47.01	987.21	11-08-2025	Credit card	8.7
+377b0e60-8	A	Naypyitaw	Member	Female	Fashion accessories	40	6	12	252	18-11-2025	Cash	6.7
+69593bf4-8	A	Yangon	Member	Male	Electronic accessories	72.64	2	7.26	152.54	17-10-2025	Cash	6
+bb1b4d76-0	C	Naypyitaw	Member	Female	Sports and travel	53.93	1	2.7	56.63	01-06-2025	Credit card	8.5
+9de41b29-a	A	Yangon	Member	Female	Electronic accessories	85.81	3	12.87	270.3	25-03-2026	Ewallet	7.2
+bcbcc980-b	C	Mandalay	Member	Female	Food and beverages	14.18	4	2.84	59.56	10-11-2025	Ewallet	4.8
+e8a4256b-3	A	Naypyitaw	Normal	Male	Fashion accessories	98.98	9	44.54	935.36	22-11-2025	Ewallet	9.2
+6d7eff0c-8	C	Mandalay	Normal	Female	Home and lifestyle	84.58	8	33.83	710.47	28-09-2025	Credit card	8
+8476d950-1	B	Yangon	Member	Female	Food and beverages	88.51	1	4.43	92.94	16-04-2026	Cash	6.9
+d1d8e63c-1	C	Naypyitaw	Normal	Female	Home and lifestyle	19.88	2	1.99	41.75	26-02-2026	Cash	5.3
+eea1afe6-0	A	Yangon	Normal	Male	Health and beauty	77.19	1	3.86	81.05	16-01-2026	Cash	9
+405f9d35-9	C	Yangon	Member	Female	Sports and travel	18.98	4	3.8	79.72	01-04-2026	Credit card	4.9
+62ce244b-4	C	Naypyitaw	Member	Female	Health and beauty	71.27	3	10.69	224.5	07-12-2025	Credit card	5.9
+ebbe554d-c	C	Naypyitaw	Normal	Male	Electronic accessories	28.73	7	10.06	211.17	22-05-2025	Cash	7.7
+bf9b8da9-1	C	Naypyitaw	Normal	Male	Home and lifestyle	64.48	7	22.57	473.93	31-12-2025	Ewallet	4.3
+459a429c-5	C	Naypyitaw	Member	Female	Fashion accessories	60.65	8	24.26	509.46	26-11-2025	Cash	8.7
+1e74359f-3	C	Yangon	Normal	Female	Fashion accessories	26.7	2	2.67	56.07	15-02-2026	Credit card	5.1
+7121510e-f	B	Mandalay	Member	Male	Sports and travel	50.38	10	25.19	528.99	14-02-2026	Cash	7.2
+e7123f7a-b	B	Yangon	Member	Female	Fashion accessories	33.84	10	16.92	355.32	28-01-2026	Credit card	7.6
+4724fff4-9	A	Naypyitaw	Member	Female	Home and lifestyle	35.66	2	3.57	74.89	24-01-2026	Cash	4.9
+69391473-1	C	Naypyitaw	Member	Female	Health and beauty	89.19	10	44.59	936.49	13-10-2025	Credit card	5.4
+51a89087-0	B	Naypyitaw	Normal	Female	Sports and travel	32.84	3	4.93	103.45	28-01-2026	Cash	10
+d0408fd4-5	C	Yangon	Member	Female	Food and beverages	71.06	1	3.55	74.61	27-04-2026	Ewallet	5.5
+cde2fe70-b	A	Naypyitaw	Member	Male	Food and beverages	23.47	1	1.17	24.64	09-03-2026	Credit card	8.5
+47b25d92-6	A	Yangon	Member	Female	Sports and travel	88.37	7	30.93	649.52	17-02-2026	Credit card	6.1
+e809a08b-7	A	Mandalay	Member	Male	Fashion accessories	28.03	4	5.61	117.73	25-04-2026	Ewallet	5.6
+5b277f1a-4	C	Yangon	Normal	Male	Sports and travel	85.94	4	17.19	360.95	13-11-2025	Credit card	8
+a653e2aa-f	C	Yangon	Member	Female	Home and lifestyle	74.47	3	11.17	234.58	26-07-2025	Credit card	9.9
+395ba4b1-b	C	Naypyitaw	Member	Male	Health and beauty	53.61	8	21.44	450.32	23-08-2025	Cash	9.2
+4cbda2e3-2	C	Yangon	Normal	Male	Fashion accessories	78.18	8	31.27	656.71	11-05-2026	Ewallet	5.7
+363be914-4	C	Naypyitaw	Normal	Male	Health and beauty	87.88	3	13.18	276.82	24-05-2025	Credit card	4.7
+a5f5ad76-5	B	Yangon	Member	Female	Home and lifestyle	35.26	5	8.81	185.11	18-12-2025	Ewallet	4.1
+101f6ef0-6	A	Yangon	Member	Male	Sports and travel	69.42	9	31.24	656.02	01-12-2025	Cash	5.8
+09653181-c	C	Mandalay	Member	Female	Food and beverages	78.04	9	35.12	737.48	28-11-2025	Cash	9.4
+1dc6e4e4-6	C	Mandalay	Member	Male	Electronic accessories	69.27	7	24.24	509.13	28-11-2025	Ewallet	6.6
+398f73f3-6	B	Naypyitaw	Member	Male	Food and beverages	81.51	6	24.45	513.51	29-05-2025	Credit card	4.7
+a257e31c-d	C	Mandalay	Member	Male	Sports and travel	82.24	8	32.9	690.82	12-12-2025	Credit card	6.9
+4113034b-c	B	Yangon	Normal	Female	Home and lifestyle	74.17	6	22.25	467.27	20-02-2026	Ewallet	7.7
+e7ea6806-d	B	Yangon	Member	Female	Sports and travel	98.09	10	49.05	1029.95	12-05-2026	Credit card	4.5
+dd2eccd7-f	A	Yangon	Normal	Male	Fashion accessories	13.58	4	2.72	57.04	03-02-2026	Ewallet	6.5
+45a662f7-b	C	Mandalay	Member	Female	Fashion accessories	19.87	5	4.97	104.32	19-03-2026	Ewallet	5
+3fe5a7ce-c	B	Mandalay	Member	Female	Home and lifestyle	81.4	10	40.7	854.7	21-12-2025	Cash	8.1
+323941de-3	C	Mandalay	Normal	Male	Home and lifestyle	26.2	7	9.17	192.57	12-09-2025	Cash	8.7
+d609eabb-f	B	Mandalay	Normal	Male	Sports and travel	26.85	10	13.43	281.93	08-11-2025	Cash	9.2
+46af3446-b	A	Mandalay	Member	Female	Food and beverages	19.84	10	9.92	208.32	13-04-2026	Ewallet	7
+f81da5c2-5	C	Yangon	Member	Male	Electronic accessories	40.01	1	2	42.01	29-09-2025	Ewallet	6.1
+da3aa701-f	C	Naypyitaw	Normal	Female	Electronic accessories	77.84	3	11.68	245.2	12-12-2025	Credit card	5.6
+9af31bf3-1	B	Naypyitaw	Normal	Male	Health and beauty	79.84	3	11.98	251.5	16-09-2025	Cash	5.2
+6dda5fbb-d	B	Naypyitaw	Normal	Female	Sports and travel	31.32	5	7.83	164.43	14-10-2025	Ewallet	5.3
+2c12f2a2-5	C	Naypyitaw	Member	Female	Health and beauty	16.45	7	5.76	120.91	25-09-2025	Ewallet	8.6
+42037c27-3	A	Naypyitaw	Normal	Male	Sports and travel	85.28	8	34.11	716.35	05-03-2026	Credit card	5.4
+1f5f560e-2	B	Mandalay	Member	Female	Fashion accessories	59.23	4	11.85	248.77	26-01-2026	Ewallet	9
+2f82339f-8	A	Yangon	Member	Female	Food and beverages	58.41	7	20.44	429.31	08-03-2026	Cash	6.7
+37826ba1-8	A	Mandalay	Member	Female	Fashion accessories	13.59	6	4.08	85.62	21-05-2026	Credit card	6.9
+1238fa08-6	B	Yangon	Member	Female	Food and beverages	80.53	2	8.05	169.11	17-07-2025	Cash	5
+1.95E+06	C	Yangon	Member	Female	Electronic accessories	76.9	6	23.07	484.47	15-02-2026	Cash	6.2
+b1b35fe8-1	B	Naypyitaw	Normal	Female	Electronic accessories	47.47	2	4.75	99.69	12-07-2025	Cash	5.5
+22f47c86-a	C	Mandalay	Member	Female	Home and lifestyle	31.84	2	3.18	66.86	25-09-2025	Credit card	6
+5abe8230-2	C	Yangon	Normal	Female	Electronic accessories	57.79	3	8.67	182.04	28-05-2025	Credit card	5.5
+fc027c29-5	C	Mandalay	Member	Female	Home and lifestyle	88.01	6	26.4	554.46	16-04-2026	Cash	6.6
+d16c89d4-9	A	Naypyitaw	Member	Male	Sports and travel	19.54	6	5.86	123.1	13-07-2025	Cash	7.9
+e92d0c96-4	C	Naypyitaw	Member	Male	Food and beverages	72.02	3	10.8	226.86	04-05-2026	Credit card	4.6
+c012da26-1	C	Naypyitaw	Member	Female	Fashion accessories	61.43	2	6.14	129	26-07-2025	Ewallet	4.3
+1599cdeb-f	A	Mandalay	Member	Male	Home and lifestyle	70.38	5	17.59	369.49	07-07-2025	Cash	9.8
+7b42292d-b	B	Yangon	Normal	Male	Food and beverages	29.91	2	2.99	62.81	02-11-2025	Credit card	4.8
+6621d3b2-1	C	Naypyitaw	Normal	Male	Health and beauty	17.56	6	5.27	110.63	24-12-2025	Ewallet	5.1
+5704b600-3	C	Yangon	Member	Male	Sports and travel	15.72	1	0.79	16.51	02-07-2025	Cash	5.2
+57e13b43-2	B	Yangon	Normal	Female	Sports and travel	94.54	2	9.45	198.53	12-05-2026	Credit card	9.4
+e0f46b58-e	C	Naypyitaw	Member	Female	Electronic accessories	14.05	8	5.62	118.02	23-09-2025	Ewallet	8.8
+614a124b-3	A	Yangon	Member	Female	Electronic accessories	15.9	9	7.16	150.26	23-05-2025	Credit card	8.2
+28bdf751-8	C	Naypyitaw	Member	Male	Health and beauty	74.25	1	3.71	77.96	22-01-2026	Credit card	6.1
+b2d15372-1	C	Yangon	Normal	Female	Health and beauty	85.95	10	42.98	902.48	03-08-2025	Credit card	7.8
+7024022d-3	B	Mandalay	Normal	Male	Fashion accessories	45.15	10	22.58	474.08	27-04-2026	Cash	7
+1473fa91-2	B	Mandalay	Member	Female	Health and beauty	85.18	2	8.52	178.88	02-02-2026	Cash	4.8
+3e73cf00-3	B	Mandalay	Normal	Male	Home and lifestyle	81.37	2	8.14	170.88	21-04-2026	Credit card	4.1
+e404c629-a	B	Naypyitaw	Member	Female	Home and lifestyle	57.98	7	20.29	426.15	29-12-2025	Credit card	8.4
+ae3724a1-a	C	Naypyitaw	Member	Female	Electronic accessories	97.2	4	19.44	408.24	21-05-2026	Cash	8.3
+23d5510c-8	B	Mandalay	Member	Male	Health and beauty	26.58	3	3.99	83.73	26-06-2025	Credit card	7.9
+72782895-c	B	Yangon	Member	Female	Home and lifestyle	85.17	1	4.26	89.43	10-04-2026	Cash	4.5
+436d8dbf-a	A	Yangon	Member	Male	Health and beauty	56.39	7	19.74	414.47	17-07-2025	Ewallet	8.5
+0f71f442-9	A	Naypyitaw	Normal	Female	Sports and travel	68.73	5	17.18	360.83	11-08-2025	Ewallet	8.8
+22b6e970-9	B	Naypyitaw	Normal	Female	Sports and travel	87.57	5	21.89	459.74	31-01-2026	Cash	6.1
+a91a505f-6	B	Naypyitaw	Normal	Male	Fashion accessories	85.33	4	17.07	358.39	15-05-2026	Ewallet	4.3
+e89eaecc-5	A	Naypyitaw	Normal	Male	Electronic accessories	52.33	3	7.85	164.84	25-06-2025	Credit card	4.1
+84cc14e1-2	A	Mandalay	Member	Male	Fashion accessories	55.38	5	13.85	290.75	06-10-2025	Credit card	7.3
+4998a259-c	A	Yangon	Normal	Female	Health and beauty	32.87	8	13.15	276.11	15-10-2025	Credit card	7.3
+beef1414-5	C	Naypyitaw	Member	Male	Health and beauty	74.93	6	22.48	472.06	15-06-2025	Cash	6.4
+8543ed85-8	C	Naypyitaw	Normal	Female	Health and beauty	58.13	6	17.44	366.22	23-01-2026	Ewallet	6
+ebbf3b23-7	A	Yangon	Normal	Male	Home and lifestyle	38.64	8	15.46	324.58	08-06-2025	Cash	8.3
+d8ad341b-7	A	Mandalay	Normal	Female	Fashion accessories	80.67	7	28.23	592.92	11-09-2025	Credit card	7.5
+782a7341-7	C	Yangon	Member	Male	Sports and travel	61.08	5	15.27	320.67	11-06-2025	Ewallet	7.1
+0d88eb57-f	A	Mandalay	Normal	Male	Food and beverages	53.71	2	5.37	112.79	16-05-2026	Cash	4.8
+4c9cc66f-5	A	Yangon	Member	Female	Home and lifestyle	50.43	6	15.13	317.71	10-03-2026	Ewallet	9.6
+35be09f2-e	B	Yangon	Member	Female	Health and beauty	45.02	3	6.75	141.81	08-05-2026	Ewallet	7.9
+6854849b-a	B	Mandalay	Normal	Female	Health and beauty	31.74	8	12.7	266.62	03-04-2026	Credit card	7.8
+e413ba80-4	C	Naypyitaw	Normal	Female	Health and beauty	33.07	3	4.96	104.17	24-02-2026	Cash	9.2
+593d5131-d	C	Yangon	Normal	Female	Health and beauty	63.73	10	31.86	669.16	11-01-2026	Cash	5.8
+bf0e6b4f-c	B	Naypyitaw	Member	Female	Health and beauty	68.4	5	17.1	359.1	27-05-2025	Ewallet	6.9
+417e9638-d	A	Mandalay	Member	Female	Food and beverages	93.33	5	23.33	489.98	29-01-2026	Credit card	8.1
+26f74554-2	C	Naypyitaw	Member	Male	Electronic accessories	40.02	4	8	168.08	04-05-2026	Credit card	5.1
+081576d4-c	B	Mandalay	Normal	Male	Sports and travel	22.39	7	7.84	164.57	12-12-2025	Cash	9.6
+a7400cf7-1	C	Yangon	Normal	Female	Fashion accessories	75.76	5	18.94	397.74	17-02-2026	Ewallet	4.2
+3880bc67-4	C	Yangon	Member	Male	Sports and travel	93.84	8	37.54	788.26	24-06-2025	Ewallet	4.7
+29b08c1a-9	C	Yangon	Normal	Female	Fashion accessories	76.93	8	30.77	646.21	07-08-2025	Ewallet	6.2
+c8a5f195-d	B	Yangon	Normal	Female	Sports and travel	17.16	4	3.43	72.07	14-06-2025	Credit card	5
+81108bec-c	A	Naypyitaw	Member	Male	Fashion accessories	43.58	4	8.72	183.04	13-06-2025	Cash	6.7
+27c5dce7-3	A	Naypyitaw	Member	Male	Health and beauty	65.62	6	19.69	413.41	20-09-2025	Cash	4.3
+292c8760-8	A	Naypyitaw	Normal	Male	Home and lifestyle	99.98	10	49.99	1049.79	10-10-2025	Ewallet	5.4
+d89c44ad-9	B	Yangon	Member	Female	Health and beauty	32.19	5	8.05	169	15-05-2026	Credit card	6.2
+2c6e1453-1	B	Yangon	Member	Male	Health and beauty	60.03	2	6	126.06	05-04-2026	Ewallet	9.9
+13026ed3-8	C	Yangon	Member	Male	Fashion accessories	13.95	4	2.79	58.59	16-12-2025	Credit card	6.1
+9e67971d-f	B	Mandalay	Member	Male	Electronic accessories	17.54	1	0.88	18.42	28-11-2025	Cash	8.1
+facfe9f0-8	C	Mandalay	Normal	Female	Sports and travel	38.13	6	11.44	240.22	23-09-2025	Ewallet	5.8
+f318a0b7-9	C	Naypyitaw	Normal	Female	Food and beverages	10.35	10	5.18	108.68	08-10-2025	Cash	8.9
+cd56c0c4-2	C	Mandalay	Normal	Female	Home and lifestyle	16.32	5	4.08	85.68	19-07-2025	Cash	6
+e94058be-e	C	Mandalay	Member	Female	Home and lifestyle	16.03	1	0.8	16.83	23-06-2025	Ewallet	6.4
+c2e8aff5-2	B	Yangon	Member	Female	Sports and travel	97.23	10	48.62	1020.92	10-03-2026	Ewallet	5.3
+ebaae22d-4	B	Mandalay	Normal	Male	Electronic accessories	77.87	7	27.25	572.34	17-08-2025	Credit card	9.4
+56a26da8-c	B	Mandalay	Normal	Female	Fashion accessories	14.49	4	2.9	60.86	05-12-2025	Cash	9.9
+df5d25cc-1	C	Naypyitaw	Member	Male	Home and lifestyle	19.78	1	0.99	20.77	17-11-2025	Cash	6.8
+1d22709d-c	A	Yangon	Member	Female	Food and beverages	82.36	3	12.35	259.43	25-09-2025	Credit card	9.4
+de934082-0	B	Mandalay	Normal	Female	Health and beauty	33.94	8	13.58	285.1	16-02-2026	Cash	8.1
+22627735-5	B	Mandalay	Member	Male	Health and beauty	28.16	3	4.22	88.7	25-12-2025	Cash	6.1
+a9ddac01-e	B	Naypyitaw	Normal	Female	Fashion accessories	92.95	6	27.89	585.59	07-07-2025	Cash	9.9
+44edfeed-9	C	Naypyitaw	Member	Female	Home and lifestyle	12.28	9	5.53	116.05	21-07-2025	Cash	9.1
+6a14dc12-5	C	Naypyitaw	Member	Female	Fashion accessories	64.23	2	6.42	134.88	12-10-2025	Ewallet	9.9
+6c0a2660-a	A	Mandalay	Normal	Female	Home and lifestyle	19.15	6	5.75	120.65	13-08-2025	Ewallet	9.3
+93b990d4-7	C	Naypyitaw	Member	Male	Electronic accessories	40.43	6	12.13	254.71	01-07-2025	Cash	7.7
+d2f55a5b-f	B	Yangon	Member	Female	Fashion accessories	49.88	3	7.48	157.12	15-01-2026	Ewallet	4.5
+0eae8cfc-e	C	Mandalay	Normal	Female	Food and beverages	46.68	7	16.34	343.1	01-08-2025	Cash	9.7
+57a44f7e-e	B	Naypyitaw	Member	Male	Food and beverages	94.56	1	4.73	99.29	03-11-2025	Cash	8.5
+afd90002-c	A	Naypyitaw	Member	Female	Sports and travel	11.81	9	5.31	111.6	11-02-2026	Ewallet	8.6
+784439d0-b	A	Yangon	Normal	Female	Electronic accessories	57.2	6	17.16	360.36	11-12-2025	Ewallet	6.5
+695d325e-3	A	Mandalay	Normal	Female	Fashion accessories	56.39	2	5.64	118.42	27-06-2025	Ewallet	9.9
+d7e16bc5-5	C	Yangon	Member	Female	Sports and travel	17.56	8	7.02	147.5	06-09-2025	Ewallet	7.3
+b81bfbb6-5	C	Mandalay	Normal	Female	Health and beauty	73.65	1	3.68	77.33	01-11-2025	Ewallet	7.1
+8a4487f2-6	A	Yangon	Member	Male	Fashion accessories	97.25	10	48.62	1021.12	23-12-2025	Credit card	5.7
+808ce4d7-a	A	Yangon	Normal	Male	Home and lifestyle	73.82	5	18.45	387.55	08-06-2025	Cash	4.7
+b4818de0-4	A	Naypyitaw	Member	Female	Home and lifestyle	69.67	9	31.35	658.38	28-01-2026	Ewallet	5.2
+66ec9219-1	A	Naypyitaw	Member	Female	Health and beauty	94.16	7	32.96	692.08	07-04-2026	Cash	8.3
+2ea60cd7-6	B	Yangon	Normal	Female	Home and lifestyle	72.48	7	25.37	532.73	02-08-2025	Cash	5.5
+541389ff-3	A	Yangon	Normal	Female	Electronic accessories	64.71	6	19.41	407.67	24-04-2026	Cash	5.5
+f5c42b83-2	C	Mandalay	Member	Female	Food and beverages	91.71	6	27.51	577.77	24-11-2025	Cash	7.2
+9ba67b35-b	B	Naypyitaw	Normal	Female	Fashion accessories	40.79	5	10.2	214.15	28-07-2025	Cash	9.2
+7381118e-c	C	Mandalay	Member	Male	Sports and travel	12.37	4	2.47	51.95	15-05-2026	Credit card	9
+fd5c6154-c	C	Yangon	Member	Female	Fashion accessories	81.02	5	20.25	425.35	07-02-2026	Cash	8.6
+f597f92a-d	C	Naypyitaw	Normal	Female	Food and beverages	77.31	1	3.87	81.18	23-04-2026	Ewallet	7.7
+d3698b87-d	A	Yangon	Member	Male	Sports and travel	60.12	8	24.05	505.01	04-12-2025	Cash	7.5
+e94fa49c-4	C	Naypyitaw	Normal	Male	Health and beauty	65.94	4	13.19	276.95	12-03-2026	Credit card	9.7
+a59ae605-4	B	Mandalay	Member	Male	Sports and travel	60.68	5	15.17	318.57	08-05-2026	Ewallet	4.1
+b8efe09f-a	A	Naypyitaw	Normal	Male	Health and beauty	54.08	9	24.34	511.06	11-02-2026	Credit card	7.8
+491fda7a-2	A	Mandalay	Normal	Female	Fashion accessories	36.6	7	12.81	269.01	27-02-2026	Cash	8.1
+316ec395-d	B	Yangon	Member	Male	Fashion accessories	95.27	2	9.53	200.07	07-12-2025	Ewallet	10
+c092c4d7-2	C	Naypyitaw	Member	Female	Sports and travel	41.23	10	20.61	432.91	22-10-2025	Ewallet	7.3
+1454d772-a	C	Naypyitaw	Normal	Male	Electronic accessories	94.01	9	42.3	888.39	13-11-2025	Credit card	5.4
+7e30ce28-c	B	Naypyitaw	Normal	Female	Health and beauty	59.54	5	14.88	312.58	07-07-2025	Ewallet	7.2
+5aba1c35-4	C	Naypyitaw	Normal	Male	Electronic accessories	54.67	10	27.34	574.04	16-12-2025	Credit card	9.4
+9999e28f-7	C	Yangon	Normal	Male	Food and beverages	16.07	1	0.8	16.87	21-07-2025	Credit card	5.1
+6a383138-7	C	Naypyitaw	Member	Female	Sports and travel	51	10	25.5	535.5	25-07-2025	Credit card	5.2
+47b25887-4	A	Yangon	Member	Female	Home and lifestyle	14.09	2	1.41	29.59	20-12-2025	Ewallet	9.8
+afea1f60-5	A	Mandalay	Normal	Female	Fashion accessories	32.24	4	6.45	135.41	08-07-2025	Credit card	7.2
+dd027314-8	A	Naypyitaw	Normal	Male	Health and beauty	91.66	4	18.33	384.97	07-02-2026	Ewallet	6.2
+d91dfd06-c	A	Naypyitaw	Normal	Male	Home and lifestyle	84.85	7	29.7	623.65	04-06-2025	Credit card	4.1
+9e0362cb-e	C	Yangon	Normal	Female	Home and lifestyle	93.73	1	4.69	98.42	30-01-2026	Credit card	8.4
+47b77050-7	B	Naypyitaw	Member	Female	Electronic accessories	88.89	2	8.89	186.67	18-01-2026	Ewallet	5.5
+4ab17459-b	C	Mandalay	Member	Female	Sports and travel	12.64	6	3.79	79.63	22-11-2025	Ewallet	8.9
+42333337-6	C	Mandalay	Normal	Male	Sports and travel	25.93	5	6.48	136.13	01-05-2026	Credit card	7.5
+ed22b7b0-4	C	Naypyitaw	Member	Female	Electronic accessories	30.31	1	1.52	31.83	19-09-2025	Credit card	7.7
+3b0c63db-8	B	Mandalay	Member	Female	Sports and travel	92.57	4	18.51	388.79	03-02-2026	Ewallet	6.8
+a58ea2be-1	A	Naypyitaw	Normal	Female	Fashion accessories	47.54	5	11.88	249.58	13-02-2026	Cash	8.2
+3f83fede-c	C	Yangon	Member	Male	Health and beauty	37.41	10	18.7	392.8	23-04-2026	Credit card	5.6
+8cb9a768-0	C	Naypyitaw	Normal	Male	Fashion accessories	62.96	9	28.33	594.97	14-10-2025	Cash	8.9
+12156649-3	C	Mandalay	Normal	Male	Health and beauty	35.82	4	7.16	150.44	09-07-2025	Credit card	7
+b195ddc2-8	B	Naypyitaw	Member	Male	Sports and travel	34.55	2	3.46	72.56	05-06-2025	Credit card	5.3
+b352f441-d	A	Mandalay	Normal	Female	Electronic accessories	14.86	8	5.94	124.82	02-05-2026	Cash	6.7
+061b54be-2	B	Mandalay	Normal	Female	Health and beauty	79.13	6	23.74	498.52	18-07-2025	Ewallet	5.1
+9a1cf160-d	B	Yangon	Normal	Female	Health and beauty	72.04	3	10.81	226.93	19-08-2025	Cash	9.8
+720a9dc5-a	C	Yangon	Normal	Female	Fashion accessories	44.87	6	13.46	282.68	21-10-2025	Credit card	4.3
+79cea9cd-2	A	Naypyitaw	Normal	Male	Fashion accessories	97.01	8	38.8	814.88	23-05-2025	Cash	8.8
+da5a4afb-a	B	Mandalay	Normal	Male	Health and beauty	91.89	4	18.38	385.94	07-07-2025	Ewallet	5.8
+45ea1eca-7	C	Yangon	Member	Female	Health and beauty	33.99	4	6.8	142.76	25-10-2025	Ewallet	6.9
+54d76aed-4	B	Mandalay	Member	Female	Sports and travel	93.83	3	14.07	295.56	02-07-2025	Ewallet	8
+9002619d-b	C	Yangon	Normal	Male	Home and lifestyle	12.84	7	4.49	94.37	15-09-2025	Cash	9.1
+feddade0-4	C	Yangon	Member	Female	Home and lifestyle	76.81	5	19.2	403.25	04-07-2025	Credit card	4.2
